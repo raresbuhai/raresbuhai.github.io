@@ -451,6 +451,10 @@ h2 {
   /* Keep the venue badge rightmost, after any Lean proof badge,
      so venue badges line up in one column on wide screens. */
   order: 1;
+  /* Common width (fits "STOC 2023") so most Lean badges next to it
+     line up too, at every width; longer venues just run wider. */
+  min-width: 102px;
+  text-align: center;
 }
 
 @media (max-width: 640px) {
