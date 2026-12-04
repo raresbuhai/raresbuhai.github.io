@@ -413,7 +413,8 @@ h2 {
   min-width: 0;
 }
 
-.publication-item > a {
+.publication-item > a,
+.pub-title {
   display: inline-block;
   max-width: 100%;
   font-weight: 600;
@@ -421,6 +422,18 @@ h2 {
   line-height: 1.25;
   margin-bottom: 7px;
   overflow-wrap: anywhere;
+}
+
+/* A paper split into parts on arXiv: the title itself is not a link,
+   each part links to its own arXiv entry. */
+.pub-title {
+  color: var(--text);
+}
+
+.pub-parts {
+  margin-left: 0.3em;
+  color: var(--muted);
+  white-space: nowrap;
 }
 
 .pub-meta {
